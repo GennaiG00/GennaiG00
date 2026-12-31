@@ -2,7 +2,7 @@
 
 Welcome to my GitHub profile! I am a **Computer Engineer** specializing in **mobile robotics and autonomous navigation**. My passion lies in robotic exploration, intelligent path planning, and developing algorithms for complex, unstructured environments.
 
-Currently, I am working as a **Research Fellow** at the Department of Information Engineering, University of Florence.
+Currently, I am working as a **Ph.D. student** at the Department of Information Engineering, University of Florence.
 
 ---
 
