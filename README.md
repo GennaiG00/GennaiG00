@@ -1,59 +1,46 @@
-# Hi there, I'm Gian Maria Gennai 👋
+# Gian Maria Gennai
 
-Welcome to my GitHub profile! I am a **Computer Engineer** specializing in **mobile robotics and autonomous navigation**. My passion lies in robotic exploration, intelligent path planning, and developing algorithms for complex, unstructured environments.
+**Ph.D. Student in Autonomous Robot Exploration** @ University of Florence (Department of Information Engineering)
 
-Currently, I am working as a **Ph.D. student** at the Department of Information Engineering, University of Florence.
+I build autonomous exploration, SLAM, and local motion planning algorithms for legged and mobile robots operating in unstructured, GPS-denied environments — tested on real hardware like the **Boston Dynamics Spot**.
 
----
-
-## 🛠️ Technical Skills
-
-* **Programming Languages:** C, C++, Python, Java, JavaScript
-* **Web Technologies:** HTML, CSS
-* **Tools & Software:** Spot SDK, Git, AutoCAD, StarUML, ns-3, LaTeX
-* **Other:** IoT Prototyping, Basic Networking
+<!-- OPZIONALE MA FORTEMENTE CONSIGLIATO: carica una GIF leggera (<5MB) nel repo e scommenta la riga sotto -->
+<!-- ![Spot autonomous forest exploration demo](./assets/spot_forest_demo.gif) -->
 
 ---
 
-## 🚀 Featured Projects & Research
-
-### 🌲 Autonomous Forest Exploration with SPOT (Master Thesis & Research)
-Research project focused on navigation, mapping strategies, and local motion planning for the **Boston Dynamics SPOT** quadruped robot in challenging, dense forestry environments.
-* Developed a local motion planning framework designed specifically for unstructured terrain.
-* Integrated multi-algorithm exploration strategies to optimize path efficiency and robot safety.
-* **Tech Stack:** Python, Spot SDK (all algorithms implemented and tested directly on the physical robot).
-* *Presented at the 15th National SISEF Congress and CNR-IBE (2026)*.
-
-### 🏛️ Smart Guide Web Application (Bachelor Thesis)
-Development of a responsive web platform for interactive cultural heritage navigation.
-* **Tech Stack:** HTML, CSS, JavaScript, Python.
+### 🔭 Currently Working On
+- High-level autonomous exploration planners combining [es. frontier-based / information-theoretic] goal selection with SLAM-based mapping.
+- Local motion planning and obstacle avoidance pipelines for cluttered outdoor environments.
+- Benchmarking exploration efficiency and localization robustness in simulation and field experiments.
 
 ---
 
-## 🎓 Education & Academic Engagements
-
-* **Research Fellowship (2026 – Present):** Department of Information Engineering, University of Florence.
-* **Master's Degree in Multimedia Systems (2023 – 2026):** University of Florence.
-* **Erasmus+ Programme (2024/2025):** Linnaeus University (Växjö, Sweden — 5 months).
-* **Bachelor's Degree in Computer Engineering:** University of Florence.
-
-*Selected to participate in the **International Euregio Summer School on Legged Robots 2026** (Trento, Italy) focused on advanced methodologies for legged robots*.
+### 🛠️ Tech Stack
+- **Languages:** C++, Python, C, Java
+- **Robotics & Autonomy:** Autonomous Exploration, SLAM, Motion Planning, Obstacle Avoidance, Boston Dynamics Spot SDK, [es. ROS 2, Nav2]
+- **Tools & Libraries:** Linux, Git, LaTeX, [es. Open3D, OpenCV, Eigen, CMake, Docker, Gazebo / MuJoCo]
 
 ---
 
-## 💬 Languages & Soft Skills
+### 🚀 Featured Work
 
-* **Languages:** Italian (Native), English (B2)
-* **Soft Skills:** Analytical Problem Solving, Cross-functional Teamwork, Technical Communication, Adaptability, Cross-cultural Collaboration, Time Management
-
----
-
-## 🎸 Beyond Coding
-When I'm not working with robots, I love playing the acoustic and electric guitar, with a strong interest in Classic Rock, Rock 'n' Roll, and Blues. I also enjoy volunteering with *Gli Efelanti* in Arezzo, supporting and organizing community events.
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Autonomous Forest Exploration (Spot)** | Local motion planning & multi-strategy exploration framework validated on the physical Boston Dynamics Spot in dense woodland. | `Python` `Spot SDK` `[C++/ROS2]` | [Project Page](https://gennaig00.github.io/MyPage/) · [Video Demo]([link]) · [Code]([link-se-pubblico]) |
+| **[Nome Repo Pubblico C++/Python]** | [Breve descrizione tecnica di un algoritmo di planning/SLAM/simulazione con codice pubblico e pulito.] | `C++` `CMake` `[Open3D]` | [Repository]([link]) |
+| **Smart Guide Web App** | Responsive web platform for interactive cultural heritage navigation (B.Sc. Thesis). | `Python` `JavaScript` | [Repository]([link]) |
 
 ---
 
-## 📫 Connect with Me
+### 🎤 Selected Talks & Activities
+- **SISEF 15th National Congress (2026)** — *Development of exploration algorithms for the Spot robot with applications to forest mapping*
+- **CNR-IBE Technical Seminar (2026)** — Invited talk & live field demo on autonomous forest mapping with Spot
+- **Euregio Summer School on Legged Robots (2026)** — Selected Ph.D. participant (Trento, Italy)
 
-* **Email:** [gennai.gianmaria(AT)gmail.com](mailto:gennai.gianmaria(AT)gmail.com)
-* **Website:** [gennaig00.github.io/MyPage](https://gennaig00.github.io/MyPage)
+---
+
+### 📫 Connect
+[Website](https://gennaig00.github.io/MyPage/) · [LinkedIn](https://linkedin.com/in/[your-handle]) · [Email](mailto:gennai.gianmaria@gmail.com) <!-- · [Google Scholar]([link]) -->
+
+<sub>Outside robotics: acoustic & electric guitar (classic rock & blues) and community event organizing with <i>Gli Efelanti</i>.</sub>
